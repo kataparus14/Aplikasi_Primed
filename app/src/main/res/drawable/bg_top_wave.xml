@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="360dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="360">
+
+    <!-- Warna biru muda di atas -->
+    <path
+        android:fillColor="#7CC8FF"
+        android:pathData="
+            M0,0
+            L1080,0
+            L1080,180
+            C720,260 360,260 0,180
+            Z" />
+
+    <!-- Layer biru tipis untuk efek dua garis -->
+    <path
+        android:fillColor="#B4E0FF"
+        android:pathData="
+            M0,180
+            C360,230 720,230 1080,180
+            L1080,200
+            C720,260 360,260 0,200
+            Z" />
+
+</vector>

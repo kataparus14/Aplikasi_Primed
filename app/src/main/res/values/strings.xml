@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">PrimaMed</string>
+    <string name="login">Login</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="dont_have_account">Don\'t have account?</string>
+    <string name="or">atau</string>
+    <string name="welcome_message">Halo, %s!</string>
+    <string name="how_are_you">Bagaimana kabarmu hari ini?</string>
+    <string name="our_features">Fitur kami</string>
+    <string name="chat_doctor">Chat dokter</string>
+    <string name="health_score">Health score</string>
+    <string name="find_medicine">Cari obat</string>
+    <string name="appointment">Janji temu</string>
+    <string name="health_feed">Health feed</string>
+    <string name="greeting_format">Halo, %s!</string>
+    <string name="lorem_ipsum_long">
+        12 November 2025 - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ultricies nisi in
+        magna tristique rutrum. Proin ante felis, hendrerit eget orci porttitor, sodales pellentesque
+        elit. Curabitur convallis facilisis tellus, et scelerisque nisl lobortis non. Nulla lectus sem,
+        facilisis id nunc eu, luctus elementum ligula. Cras ullamcorper nulla felis, id condimentum libero
+        lacinia quis. Quisque ut rutrum tellus. Aenean ac gravida lectus. Maecenas egestas lobortis
+        sapien, in venenatis massa fermentum a. Nam sed aliquet lorem. Nullam at lacinia ipsum.
+        \n\n
+        Maecenas mattis porta volutpat. Nulla facilisi. Curabitur venenatis ligula massa, eget posuere
+        nunc sagittis aliquam. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere
+        cubilia curae; Fusce sollicitudin nisi volutpat, venenatis ante cursus, tincidunt neque. Maecenas
+        vel diam non justo consequat rutrum et sed nisi. Fusce at odio non nisi interdum tincidunt at
+        bibendum neque. Vivamus vel euismod mauris. Morbi molestie nunc a leo gravida tincidunt. Morbi
+        felis sapien, aliquet cursus arcu id, tincidunt vestibulum sapien. Nulla interdum risus a gravida
+        tristique. Nam gravida pharetra neque vel condimentum.
+    </string>
+</resources>

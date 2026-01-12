@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1068472530334",
+    "project_id": "primed-193b6",
+    "storage_bucket": "primed-193b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068472530334:android:be898acf49339ac823528f",
+        "android_client_info": {
+          "package_name": "com.primed.aplikasiprimed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxWgDb4g617UMiJS_BrCE1pU6p6SoM7Bw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

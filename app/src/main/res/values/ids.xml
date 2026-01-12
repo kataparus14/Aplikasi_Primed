@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnFacebook" type="id" />
+    <item name="tvWelcome" type="id" />
+    <item name="btnGoogle" type="id" />
+    <item name="edtUsername" type="id" />
+    <item name="edtPassword" type="id" />
+    <item name="btnJadwalKonsultasi" type="id" />
+    <item name="inputHeight" type="id" />
+    <item name="inputWeight" type="id" />
+    <item name="inputBMI" type="id" />
+    <item name="ivEditName" type="id" />
+    <item name="ivAddDisease" type="id" />
+    <item name="btnDone" type="id" />
+    <item name="btnLogout" type="id" />
+    <item name="tvUsername" type="id" />
+    <item name="tvValue" type="id" />
+    <item name="tvLabel" type="id" />
+    <item name="diseaseRow1" type="id" />
+    <item name="tvDiseaseName" type="id" />
+    <item name="tvStatus" type="id" />
+</resources>
